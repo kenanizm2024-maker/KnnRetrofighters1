@@ -1,6 +1,6 @@
 {
-  "name": "kenan-software-live-news",
-  "version": "1.0.0",
+  "name": "knnretrofight1",
+  "version": "1.0.0",⁰
   "private": true,
   "scripts": {
     "start": "node server.js"
